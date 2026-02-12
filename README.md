@@ -63,7 +63,8 @@ Used latitude and longitude to visualize accident hotspots.
 ---
 
 ## 📷 Dashboard Preview
-(Insert Screenshot Here)
+<img width="1422" height="802" alt="image" src="https://github.com/user-attachments/assets/11f9d848-d97b-4bb8-9125-44e855840e0d" />
+
 
 ---
 
