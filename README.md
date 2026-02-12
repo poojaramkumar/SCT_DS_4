@@ -65,6 +65,12 @@ Used latitude and longitude to visualize accident hotspots.
 ## 📷 Dashboard Preview
 <img width="1422" height="802" alt="image" src="https://github.com/user-attachments/assets/11f9d848-d97b-4bb8-9125-44e855840e0d" />
 
+## 📂 Power BI Dashboard File
+
+Due to GitHub file size limitations, the Power BI (.pbix) file is available here:
+
+🔗 [Download Dashboard File](https://drive.google.com/file/d/1Zjuo8GxrSWSlAO-xEqA3IOy5ALqXWSmD/view?usp=sharing)
+
 
 ---
 
